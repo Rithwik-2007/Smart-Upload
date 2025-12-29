@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "SmartUpload Resizer",
+  "version": "1.0.0",
+  "description": "Automatically resize and compress images to match website upload requirements using Gemini AI.",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "128": "https://picsum.photos/128"
+  }
+}

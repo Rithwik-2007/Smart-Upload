@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SmartUpload Resizer",
+  "description": "Intelligent image processor that ensures your uploads meet website-specific constraints using Gemini AI and local Canvas processing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
